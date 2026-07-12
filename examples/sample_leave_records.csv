@@ -1,0 +1,7 @@
+employee_id,employee_name,department,leave_type,from_date,to_date,days,status,annual_leave_balance
+E-101,Ali Raza,Production,Annual,2026-07-01,2026-07-03,3,Pending,12
+E-102,Sana Khan,Accounts,Monthly,2026-07-05,2026-07-05,1,Pending,8
+E-103,Umar Farooq,HR,Annual,2026-07-08,2026-07-10,3,Posted,5
+E-104,Hina Malik,Export,Annual,2026-07-12,2026-07-15,4,Pending,2
+E-105,Missing Type,Inventory,,2026-07-16,2026-07-16,1,Pending,6
+
